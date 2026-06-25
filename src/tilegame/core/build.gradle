@@ -1,0 +1,18 @@
+sourceCompatibility = 1.7
+dependencies {
+    implementation 'junit:junit:4.13.1'
+}
+
+sourceSets {
+    main {
+        java.srcDirs = ['src/']
+    }
+    test {
+        java.srcDirs = ['src/tests']
+    }
+}
+[compileJava, compileTestJava]*.options*.encoding = 'UTF-8'
+
+sourceSets.main.java.srcDirs = [ "src/" ]
+
+eclipse.project.name = appName + "-core"

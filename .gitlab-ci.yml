@@ -1,0 +1,30 @@
+image: gradle:latest
+
+before_script:
+  - cd src/tilegame/core  # Navigate to the directory containing your Gradle files
+  - GRADLE_USER_HOME="$(pwd)/.gradle"
+  - export GRADLE_USER_HOME
+
+build:
+  stage: build
+  script: gradle --build-cache assemble
+  tags:
+    - comp2100
+  cache:
+    key: "$CI_COMMIT_REF_NAME"
+    policy: push
+    paths:
+      - build
+      - .gradle
+
+test:
+  stage: test
+  script: gradle test
+  tags:
+    - comp2100
+  cache:
+    key: "$CI_COMMIT_REF_NAME"
+    policy: pull
+    paths:
+      - build
+      - .gradle

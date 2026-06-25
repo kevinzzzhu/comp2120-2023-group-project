@@ -1,0 +1,72 @@
+[
+  {
+    "index": 0,
+    "name": "Poison Potion",
+    "description": "A potion that inflicts poison on the consumer.",
+    "type": 0,
+    "hp": -10,
+    "image": "items/poisonPotion.png"
+  },
+  {
+    "index": 1,
+    "name": "Health Potion",
+    "description": "A potion that restores health to the consumer.",
+    "type": 0,
+    "hp": 20,
+    "image": "items/healthPotion.png"
+  },
+  {
+    "index": 2,
+    "name": "Sword",
+    "description": "A sharp blade used for combat.",
+    "type": 1,
+    "dmg": 15,
+    "def": 0,
+    "image": "items/sword.png"
+  },
+  {
+    "index": 3,
+    "name": "Shield",
+    "description": "A protective shield used to block attacks.",
+    "type": 1,
+    "dmg": 0,
+    "def": 10,
+    "image": "items/shield.png"
+  },
+  {
+    "index": 4,
+    "name": "Helmet",
+    "description": "Protective gear worn on the head.",
+    "type": 2,
+    "dmg": 0,
+    "def": 5,
+    "image": "items/helmet.png"
+  },
+  {
+    "index": 5,
+    "name": "Armor",
+    "description": "Protective clothing worn to reduce damage.",
+    "type": 3,
+    "dmg": 0,
+    "def": 15,
+    "image": "items/armor.png"
+  },
+  {
+    "index": 6,
+    "name": "Gloves",
+    "description": "Protective gloves that enhance grip.",
+    "type": 4,
+    "dmg": 5,
+    "def": 2,
+    "image": "items/gloves.png"
+  },
+  {
+    "index": 7,
+    "name": "Shoes",
+    "description": "Protective footwear that enhances mobility.",
+    "type": 5,
+    "dmg": 0,
+    "def": 3,
+    "image": "items/shoes.png"
+  }
+]
